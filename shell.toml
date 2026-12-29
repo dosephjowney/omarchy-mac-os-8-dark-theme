@@ -1,0 +1,132 @@
+# Mac OS 8 Platinum Dark: opaque charcoal-platinum menus, crisp dark bevels, classic indigo highlight.
+# Omarchy shell surfaces.
+
+[bar]
+background       = "#242428"
+background-alpha = 1.0
+text             = "#f0f0f4"
+active           = "#ff5c5c"
+scale-with-font  = true
+size-horizontal  = 22
+size-vertical    = 28
+
+[hyprland]
+active-border            = "rgb(5a5a68)"
+active-border-foreground = "rgb(5a5a68)"
+
+[controls]
+normal-color        = "#f0f0f4"
+normal-fill-alpha   = 0.06
+normal-border       = "#888894"
+normal-border-width = 1
+normal-border-alpha = 0.45
+
+hover-cursor-color        = "#ffffff"
+hover-cursor-fill-alpha   = 0.12
+hover-cursor-border       = "#a0a0ae"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.35
+
+focus-color        = "#ffffff"
+focus-fill-alpha   = 0.12
+focus-border       = "#7a7ae6"
+focus-border-width = 1
+focus-border-alpha = 0.55
+
+selected-color        = "#ffffff"
+selected-fill-alpha   = 0.24
+selected-border       = "#7a7ae6"
+selected-border-width = 0
+selected-border-alpha = 1.0
+
+pressed-fill-alpha   = 0.28
+selection-fill-alpha = 0.42
+
+[spacing]
+scale = 1.0
+scale-with-font = true
+
+[font]
+base-size = 12
+
+[popups]
+background       = "#242428"
+background-alpha = 1.0
+text             = "#f0f0f4"
+border           = "#52525e"
+border-alpha     = 1.0
+
+[tooltip]
+background       = "#2c2b22"
+background-alpha = 0.97
+text             = "#f5eec8"
+border           = "#6a6650"
+border-alpha     = 1.0
+
+[notifications]
+background       = "#242428"
+background-alpha = 1.0
+text             = "#f0f0f4"
+border           = "#52525e"
+border-alpha     = 1.0
+countdown        = "#7a7ae6"
+
+[launcher]
+background                = "#242428"
+background-alpha          = 1.0
+text                      = "#f0f0f4"
+border                    = "#52525e"
+border-alpha              = 1.0
+scrim                     = "#000000"
+scrim-alpha               = 0.25
+selected-background       = "#4c4cb8"
+selected-background-alpha = 1.0
+selected-text             = "#ffffff"
+selected-border           = "#7a7ae6"
+selected-border-alpha     = 0.4
+
+[menu]
+background                = "#242428"
+background-alpha          = 1.0
+text                      = "#f0f0f4"
+border                    = "#52525e"
+border-alpha              = 1.0
+scrim                     = "#000000"
+scrim-alpha               = 0.25
+selected-background       = "#4c4cb8"
+selected-background-alpha = 1.0
+selected-text             = "#ffffff"
+selected-border           = "#7a7ae6"
+selected-border-alpha     = 0.4
+
+[polkit]
+background       = "#1e1e23"
+background-alpha = 1.0
+text             = "#f0f0f4"
+text-error       = "#ff5c5c"
+border           = "#5a5a68"
+border-error     = "#ff5c5c"
+border-alpha     = 1.0
+scrim            = "#000000"
+scrim-alpha      = 0.55
+accent           = "#7a7ae6"
+
+[lock]
+background       = "#1e1e23"
+background-alpha = 0.88
+text             = "#f0f0f4"
+placeholder      = "#888894"
+text-error       = "#ff5c5c"
+border           = "#5a5a68"
+border-active    = "#7a7ae6"
+border-error     = "#ff5c5c"
+border-alpha     = 1.0
+selection        = "#4c4cb8"
+selection-alpha  = 0.55
+
+[image-picker]
+text                    = "#f0f0f4"
+selected-border         = "#7a7ae6"
+selected-border-alpha   = 1.0
+unselected-border       = "#f0f0f4"
+unselected-border-alpha = 0.28

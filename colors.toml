@@ -1,0 +1,34 @@
+# Mac OS 8 "Platinum Dark" — charcoal bevels, obsidian documents, glowing lavender highlights
+mode = "dark"
+
+accent = "#7a7ae6"
+selection = "#4c4cb8"
+muted = "#888894"
+
+background = "#16161a"
+dark_background = "#1e1e23"
+darker_background = "#26262c"
+lighter_background = "#2e2e36"
+
+foreground = "#f0f0f4"
+dark_foreground = "#a0a0ae"
+light_foreground = "#ffffff"
+bright_foreground = "#ffffff"
+
+red = "#ff5c5c"
+yellow = "#f0c654"
+green = "#5cd67a"
+cyan = "#5cc8e6"
+blue = "#6e8cff"
+magenta = "#c77dff"
+
+bright_red = "#ff8080"
+bright_yellow = "#ffe07d"
+bright_green = "#80eb9c"
+bright_cyan = "#8ae0f8"
+bright_blue = "#94abff"
+bright_magenta = "#dca3ff"
+
+# Classic 1px crisp dark-platinum outline
+hyprland_active_border = "rgb(5a5a68)"
+hyprland_inactive_border = "rgb(2c2c34)"
