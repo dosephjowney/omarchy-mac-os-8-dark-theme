@@ -58,7 +58,7 @@ border-alpha     = 1.0
 
 [tooltip]
 background       = "#2c2b22"
-background-alpha = 0.97
+background-alpha = 1.0
 text             = "#f5eec8"
 border           = "#6a6650"
 border-alpha     = 1.0
@@ -78,7 +78,7 @@ text                      = "#f0f0f4"
 border                    = "#52525e"
 border-alpha              = 1.0
 scrim                     = "#000000"
-scrim-alpha               = 0.25
+scrim-alpha               = 0.0
 selected-background       = "#4c4cb8"
 selected-background-alpha = 1.0
 selected-text             = "#ffffff"
@@ -92,7 +92,7 @@ text                      = "#f0f0f4"
 border                    = "#52525e"
 border-alpha              = 1.0
 scrim                     = "#000000"
-scrim-alpha               = 0.25
+scrim-alpha               = 0.0
 selected-background       = "#4c4cb8"
 selected-background-alpha = 1.0
 selected-text             = "#ffffff"
@@ -113,7 +113,7 @@ accent           = "#7a7ae6"
 
 [lock]
 background       = "#1e1e23"
-background-alpha = 0.88
+background-alpha = 1.0
 text             = "#f0f0f4"
 placeholder      = "#888894"
 text-error       = "#ff5c5c"
